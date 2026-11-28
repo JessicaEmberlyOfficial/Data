@@ -39,17 +39,18 @@ else:
   while _time != 0:
     print("Please input an a-b-c variation—this is not a finished script. Exiting in [" + str(_time) + "].")
     time.sleep(1)
-    time -= 1
+    _time -= 1
     os.system("clear")
   exit()
 if "c" in message:
   index_c = int(message.index("c") + 1)
 else:
+  os.system("clear")
   _time = 5
   while _time != 0:
     print("Please input an a-b-c variation—this is not a finished script. Exiting in [" + str(_time) + "].")
     time.sleep(1)
-    time -= 1
+    _time -= 1
     os.system("clear")
   exit()
 a = str(random.randint(-501, -1)) + str(nr[0]).replace(",", " ").replace("{", " ").replace("}", " ").replace("'", " ").replace(" ", "") + str(index_a)
