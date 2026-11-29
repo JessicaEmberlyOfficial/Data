@@ -1,7 +1,7 @@
 import os
 os.system("clear")
 question = input("What do decode?: ")
-new_input = question.replace("a", " ").replace("b", " ").replace("c", " ")
+new_input = question.replace("a", " ").replace("b", " ").replace("c", " ").replacd("d", " ").replace("e", " ").replace("f", " ").replace("g", " ").replace("h", " ").replace("i", " ").replace("j", " ").replace("k", " ").replace("l", " ").replace("m", " ").replace("n", " ").replace("o", " ").replace("p", " ").replace("q", " ").replace("r", " ").replace("s", " ").replace("t", " ").replace("u", " ").replace("v", " ").replace("w", " ").replace("x", " ").replace("y", " ").replace("z", " ")
 list = new_input.split()
 one = list[0].replace("[", "").replace("]", "").replace("'", "")
 two = list[1].replace("[", "").replace("]", "").replace("'", "")
