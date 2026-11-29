@@ -3,7 +3,7 @@ import random
 import time
 os.system("clear")
 message = input("What do I encode?: ")
-rule = {"a", "b", "c"}
+rule = {"a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"}
 nr = str(rule).split()
 letter_a = ""
 letter_b = ""
@@ -24,12 +24,14 @@ if lb == 0:
   list.append(letter_b)
 if lc == 0:
   list.append(letter_c)
+
 if la == 1:
   list.append(letter_a)
 if lb == 1:
   list.append(letter_b)
 if lc == 1:
   list.append(letter_c)
+
 if la == 2:
   list.append(letter_a)
 if lb == 2:
