@@ -1,42 +1,36 @@
 import os
 import random
-import time
 os.system("clear")
-message = input("What do I encode?: ")
-rule = {"a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"}
-nr = str(rule).split()
-letter_a = ""
-letter_b = ""
-letter_c = ""
-a = str(random.randint(-501, -1)) + str(nr[0]).replace(",", " ").replace("{", " ").replace("}", " ").replace("'", " ").replace(" ", "")
-letter_a = a
-b = str(random.randint(0, 500)) + str(nr[1]).replace(",", " ").replace("{", " ").replace("}", " ").replace("'", " ").replace(" ", "")
-letter_b = b
-c = str(random.randint(501, 1001)) + str(nr[2]).replace(",", " ").replace("{", " ").replace("}", " ").replace("'", " ").replace(" ", "")
-letter_c = c
-list = []
-la = message.find("a")
-lb = message.find("b")
-lc = message.find("c")
-if la == 0:
-  list.append(letter_a)
-if lb == 0:
-  list.append(letter_b)
-if lc == 0:
-  list.append(letter_c)
-
-if la == 1:
-  list.append(letter_a)
-if lb == 1:
-  list.append(letter_b)
-if lc == 1:
-  list.append(letter_c)
-
-if la == 2:
-  list.append(letter_a)
-if lb == 2:
-  list.append(letter_b)
-if lc == 2:
-  list.append(letter_c)
+input = input("What do I encode?: ")
+message = input.lower().replace(" ", "")
+alphabet = {"A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"}
+rule = str(alphabet).split()
+a = str(random.randint(0, 499)) + str(rule[0]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+b = str(random.randint(500, 1000)) + str(rule[1]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+c = str(random.randint(1001, 1499)) + str(rule[2]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+d = str(random.randint(1500, 2000)) + str(rule[3]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+e = str(random.randint(2001, 2499)) + str(rule[4]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+f = str(random.randint(2500, 3000)) + str(rule[5]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+g = str(random.randint(3001, 3499)) + str(rule[6]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+h = str(random.randint(3500, 4000)) + str(rule[7]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+i = str(random.randint(4001, 4499)) + str(rule[8]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+j = str(random.randint(4500, 5000)) + str(rule[9]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+k = str(random.randint(5001, 5499)) + str(rule[10]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+l = str(random.randint(5500, 6000)) + str(rule[11]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+m = str(random.randint(6001, 6499)) + str(rule[12]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+n = str(random.randint(6500, 7000)) + str(rule[13]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+o = str(random.randint(7001, 7499)) + str(rule[14]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+p = str(random.randint(7500, 8000)) + str(rule[15]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+q = str(random.randint(8001, 8499)) + str(rule[16]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+r = str(random.randint(8500, 9000)) + str(rule[17]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+s = str(random.randint(9001, 9499)) + str(rule[18]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+t = str(random.randint(9500, 10000)) + str(rule[19]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+u = str(random.randint(10001, 10499)) + str(rule[20]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+v = str(random.randint(10500, 11000)) + str(rule[21]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+w = str(random.randint(11001, 11449)) + str(rule[22]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+x = str(random.randint(11500, 12000)) + str(rule[23]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+y = str(random.randint(12001, 12499)) + str(rule[24]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+z = str(random.randint(12500, 13000)) + str(rule[25]).replace("{", "").replace("}", "").replace(",", "").replace("'", "")
+new_message = message.replace("a", a).replace("b", b).replace("c", c).replace("d", d).replace("e", e).replace("f", f).replace("g", g).replace("h", h).replace("i", i).replace("j", j).replace("k", k).replace("l", l).replace("m", m).replace("n", n).replace("o", o).replace("p", p).replace("q", q).replace("r", r).replace("s", s).replace("t", t).replace("u", u).replace("v", v).replace("w", w).replace("x", x).replace("y", y).replace("z", z)
 os.system("clear")
-print("Encoded String: " + str(list).replace(",", " ").replace("[", " ").replace("]", " ").replace("'", " ").replace(" ", ""))
+print("Encoded String: " + new_message)
